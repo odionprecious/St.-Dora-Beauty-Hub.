@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St Dora Beauty Hub - Premium Hair & Makeup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-brown': '#5D4037',
+                        'accent-gold': '#C5B358',
+                        'light-bg': '#F5F5F5',
+                        'dark-text': '#262626',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .brand-logo-text { font-family: 'Playfair Display', serif; }
+        body { padding-top: 4rem; } 
+        @media (min-width: 640px) { body { padding-top: 5rem; } }
+
+        .service-card {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.06);
+            transition: all 0.3s ease-in-out;
+        }
+        .service-card:hover {
+            box-shadow: 0 10px 15px -3px rgba(93, 64, 55, 0.2), 0 4px 6px -2px rgba(93, 64, 55, 0.1);
+            transform: translateY(-3px);
+        }
+        html { scroll-behavior: smooth; }
+        .gallery-image {
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .gallery-image:hover { transform: scale(1.05); }
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            border-top: 4px solid #C5B358;
+            border-radius: 50%;
+            width: 1.5rem;
+            height: 1.5rem;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased bg-white text-dark-text">
+
+    <nav class="fixed top-0 left-0 right-0 bg-white shadow-lg z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16 sm:h-20">
+            <a href="#" class="flex items-center space-x-3 group">
+                <div class="w-8 h-8 sm:w-10 sm:h-10 text-primary-brown group-hover:text-accent-gold transition duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M11.96 2.27c-5.3 0-9.65 4.35-9.65 9.68s4.35 9.68 9.65 9.68c5.3 0 9.65-4.35 9.65-9.68s-4.35-9.68-9.65-9.68zM14.6 15.63c-1.35 1.72-3.64 1.76-5 0-1.28-1.63-1.28-4.25 0-5.88 1.35-1.72 3.64-1.76 5 0 1.28 1.63 1.28 4.25 0 5.88zm-3.1-4.04c-.49-.62-1.33-.63-1.82 0-.46.59-.46 1.54 0 2.13.49.62 1.33.63 1.82 0 .46-.59.46-1.54 0-2.13z"/>
+                        <path d="M12.04 4.09c4.35 0 7.89 3.55 7.89 7.89s-3.54 7.89-7.89 7.89-7.89-3.55-7.89-7.89 3.54-7.89 7.89-7.89zM12.04 2.27c-5.3 0-9.65 4.35-9.65 9.68s4.35 9.68 9.65 9.68c5.3 0 9.65-4.35 9.65-9.68s-4.35-9.68-9.65-9.68z" fill="#C5B358"/>
+                    </svg>
+                </div>
+                <span class="brand-logo-text text-xl sm:text-2xl font-black text-dark-text tracking-wide group-hover:text-primary-brown transition duration-300">
+                    St Dora Beauty Hub
+                </span>
+            </a>
+
+            <div class="flex items-center space-x-4">
+                <a href="#services" class="text-dark-text hover:text-primary-brown transition duration-200 hidden md:inline font-semibold">Services</a>
+                <a href="#gallery" class="text-dark-text hover:text-primary-brown transition duration-200 hidden md:inline font-semibold">Gallery</a>
+                <a href="#booking-form" class="button bg-primary-brown text-white py-2 px-6 rounded-full shadow-md hover:bg-[#4E342E] transition duration-300 transform hover:scale-105 active:scale-95 text-sm font-bold tracking-wider">
+                    Book Now
+                </a>
+            </div>
+        </div>
+    </nav>
+    
+    <main>
+        <section class="bg-primary-brown text-white pt-20 pb-16 md:pt-32 md:pb-24 text-center" style="background: linear-gradient(rgba(93,64,55,0.85), rgba(93,64,55,0.9)), url('https://images.pexels.com/photos/3812822/pexels-photo-3812822.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2') center/cover;">
+            <div class="max-w-4xl mx-auto px-4">
+                <h2 class="brand-logo-text text-4xl sm:text-6xl font-extrabold mb-4 tracking-tight">
+                    Your Vision. Our Artistry.
+                </h2>
+                <p class="text-lg sm:text-xl font-light opacity-90 mb-8 max-w-2xl mx-auto">
+                    Where <strong>Nigerian Elegance</strong> meets <strong>World-Class Beauty</strong>. 
+                    Premium bridal makeup, gele, braids & wigs in Lagos.
+                </p>
+                <a href="#booking-form" class="cta-button bg-accent-gold text-primary-brown py-4 px-10 rounded-full font-bold text-lg shadow-2xl hover:bg-[#d4b53e] transition duration-300 transform hover:scale-105 inline-block">
+                    Book Your Slot Now
+                </a>
+            </div>
+        </section>
+
+        <section id="services" class="py-16 bg-light-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl sm:text-4xl font-display font-bold text-primary-brown mb-12 text-center">
+                    Signature Services
+                </h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="service-card bg-white p-8 rounded-2xl text-center border-t-4 border-accent-gold">
+                        <h4 class="text-2xl font-bold mb-4">Bridal & Aso-Ebi</h4>
+                        <p class="text-gray-600 mb-6">Full bridal makeup + gele + hairstyle. Flawless from 7am till midnight!</p>
+                        <a href="#booking-form" class="text-primary-brown font-bold hover:underline">Book Bridal</a>
+                    </div>
+                    <div class="service-card bg-white p-8 rounded-2xl text-center border-t-4 border-accent-gold">
+                        <h4 class="text-2xl font-bold mb-4">Protective Styles</h4>
+                        <p class="text-gray-600 mb-6">Knotless braids, twists, wigs install, cornrows – neat & long-lasting.</p>
+                        <a href="#booking-form" class="text-primary-brown font-bold hover:underline">Book Braids</a>
+                    </div>
+                    <div class="service-card bg-white p-8 rounded-2xl text-center border-t-4 border-accent-gold">
+                        <h4 class="text-2xl font-bold mb-4">Event Makeup</h4>
+                        <p class="text-gray-600 mb-6">Birthday, photoshoot, traditional wedding – glow that lasts!</p>
+                        <a href="#booking-form" class="text-primary-brown font-bold hover:underline">Book Makeup</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="py-16 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h3 class="text-3xl sm:text-4xl font-display font-bold text-primary-brown mb-12 text-center">
+                    Our Recent Work
+                </h3>
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <!-- New hairstyle & makeup images (Nigerian bridal, gele, braids) -->
+                    <img src="https://i.ytimg.com/vi/4MGIP1KcUMc/maxresdefault.jpg" alt="Nigerian Bridal Makeup And Gele Transformation" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://i.ytimg.com/vi/EbliMgwnAGc/maxresdefault.jpg" alt="NIGERIAN BRIDAL MAKEUP AND GELE TRANSFORMATION TUTORIAL" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://i.ytimg.com/vi/znm5EB19ypI/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDAncxiUkPldeIe53EJojupDzEGgQ" alt="NIGERIAN BRIDAL MAKEUP AND GELE TRANSFORMATION TUTORIAL" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://i.ytimg.com/vi/xOEZOkufM5g/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLBz2noWRsYdv10HgYMfl0bCKrwDLA" alt="Nigerian Bridal Makeup And Gele Transformation" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://i.ytimg.com/vi/FFCJyec6GVE/maxresdefault.jpg" alt="Latest & Adorable African Knotless Braids Hairstyles" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://i0.wp.com/therighthairstyles.com/wp-content/uploads/2024/12/african-braids-featured.jpg?fit=1280%2C720&ssl=1" alt="15 African Braids Hairstyles" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://i.ytimg.com/vi/AcrLWPb9r6I/maxresdefault.jpg" alt="CUTE KNOTLESS BRAIDS HAIRSTYLES" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://i0.wp.com/therighthairstyles.com/wp-content/uploads/2023/07/Knotless-braids-hairstyles-featured.jpg?fit=1280%2C720&ssl=1" alt="50 Knotless Braids Styles" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://i.ytimg.com/vi/tz5We8sK1dk/maxresdefault.jpg" alt="NIGERIAN TRADITIONAL BRIDAL MAKEUP TRANSFORMATION" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://www.linandjirsa.com/wp-content/uploads/Nigerian-Wedding-Traditions-1-scaled.jpg" alt="Nigerian Wedding Traditions" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://www.essence.com/wp-content/uploads/2023/02/Eche-and-Chika-3-1200x900.webp" alt="Love, Legacy And Unlocking Identity: My Experience In A Nigerian Wedding" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                    <img src="https://media-api.xogrp.com/images/4a88c95a-c1f9-475b-a9fd-bd66e4747c90~rs_768.h-cr_700.0.6307.4205" alt="Nigerian Wedding Traditions From Ceremony to Reception" class="w-full h-64 object-cover rounded-xl shadow-lg gallery-image">
+                </div>
+            </div>
+        </section>
+
+        <section id="booking-form" class="py-20 bg-gradient-to-b from-primary-brown to-[#4E342E]">
+            <div class="max-w-2xl mx-auto px-4 sm:px-6">
+                <h3 class="text-3xl sm:text-4xl font-display font-bold text-white mb-8 text-center">
+                    Book Your Appointment
+                </h3>
+                <div class="bg-white p-6 sm:p-10 rounded-2xl shadow-2xl">
+                    <form id="whatsapp-booking-form" class="space-y-5">
+                        <div>
+                            <label class="block text-sm font-bold text-dark-text mb-2">Full Name *</label>
+                            <input type="text" id="name" required class="w-full p-4 border-2 border-gray-300 rounded-xl focus:border-accent-gold focus:outline-none transition" placeholder="Adaeze Okeke">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-dark-text mb-2">WhatsApp Number *</label>
+                            <input type="tel" id="phone" required class="w-full p-4 border-2 border-gray-300 rounded-xl focus:border-accent-gold focus:outline-none transition" placeholder="080XXXXXXXX">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-dark-text mb-2">Service Needed</label>
+                            <select id="service" class="w-full p-4 border-2 border-gray-300 rounded-xl focus:border-accent-gold focus:outline-none">
+                                <option>Bridal Full Package (Makeup + Gele + Hair)</option>
+                                <option>Traditional Wedding Only</option>
+                                <option>Knotless Braids / Twists</option>
+                                <option>Wig Installation</option>
+                                <option>Event/Party Makeup</option>
+                                <option>Photoshoot Makeup</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-dark-text mb-2">Preferred Date</label>
+                            <input type="text" id="date" class="w-full p-4 border-2 border-gray-300 rounded-xl focus:border-accent-gold" placeholder="e.g. 25 December 2025">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-dark-text mb-2">Extra Info (optional)</label>
+                            <textarea id="message" rows="3" class="w-full p-4 border-2 border-gray-300 rounded-xl focus:border-accent-gold" placeholder="Morning slot please, coming with 2 bridesmaids, gold theme..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-accent-gold text-primary-brown py-5 rounded-xl font-bold text-xl shadow-xl hover:bg-[#e6c84a] transition transform hover:scale-[1.02]">
+                            Send Booking to WhatsApp
+                        </button>
+                        <p id="form-feedback" class="text-center text-green-600 font-bold mt-4 hidden">Redirecting to WhatsApp...</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer class="bg-dark-text text-light-bg py-10 text-center">
+        <p class="brand-logo-text text-2xl text-accent-gold mb-2">St Dora Beauty Hub</p>
+        <p class="text-sm">Lagos, Nigeria • WhatsApp: 0803 424 1086</p>
+        <p class="text-xs mt-2">© 2025 All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scroll + WhatsApp booking
+        document.getElementById('whatsapp-booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const service = document.getElementById('service').value;
+            const date = document.getElementById('date').value.trim() || 'Any date';
+            const message = document.getElementById('message').value.trim() || 'No extra info';
+
+            if (!name || !phone) {
+                alert('Please fill Name and WhatsApp number');
+                return;
+            }
+
+            const text = `*NEW BOOKING - ST DORA BEAUTY HUB* %0a%0aClient: ${name}%0aWhatsApp: ${phone}%0aService: ${service}%0aDate: ${date}%0aNotes: ${message}%0a%0aPlease confirm my slot!`;
+
+            const whatsappNumber = '2348034241086'; // Your real number
+            const url = `https://wa.me/${whatsappNumber}?text=${text}`;
+            
+            document.getElementById('form-feedback').classList.remove('hidden');
+            setTimeout(() => window.open(url, '_blank'), 1000);
+        });
+
+        // Make all "Book Now" buttons scroll smoothly
+        document.querySelectorAll('a[href="#booking-form"]').forEach(btn => {
+            btn.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector('#booking-form').scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+          </html>
